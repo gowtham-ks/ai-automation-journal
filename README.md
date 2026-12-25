@@ -1,142 +1,97 @@
 # AI Automation Learning Journal
 
-A personal learning journal documenting my four-day Value Added Course experience in AI, Agentic AI, workflow automation, and Model Context Protocol (MCP).
+A personal learning journal documenting my four-day Value Added Course experience in Artificial Intelligence, Agentic AI, and workflow automation.
 
-This website showcases the concepts I explored, practical implementations I worked on, tools I experimented with, and key takeaways from the course.
+## Overview
 
-## 🌐 Live Website
+This project is a simple website created to document the concepts, practical activities, tools, and knowledge gained throughout the four-day course.
 
-**Visit my Learning Journal:**  
-https://gowtham-ks.github.io/ai-automation-journal/
+The journal covers topics ranging from AI fundamentals and RAG to workflow automation, MCP, and multi-agent systems.
 
-## 📖 About the Course
-
-The four-day Value Added Course introduced practical concepts in modern AI systems and automation technologies.
-
-Throughout the course, I explored:
+## Topics Covered
 
 - Traditional AI Agents and Agentic AI
 - Retrieval-Augmented Generation (RAG)
-- Agentic RAG
-- Transformer architecture and attention mechanisms
+- Transformers and Attention Mechanisms
 - Computer Vision
 - APIs and Model Context Protocol (MCP)
-- Workflow automation using n8n
-- Multi-Agent AI systems
-- Local LLM fundamentals using Ollama
-- AI agent frameworks and evaluation tools
+- Workflow Automation using n8n
+- Multi-Agent AI Systems
+- Local LLM Fundamentals using Ollama
+- AI Agent Tools and Frameworks
 
-## 📅 Learning Journey
+## Technologies Used
 
-### Day 1 – Foundations of Modern AI
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
 
-- Explored the differences between traditional AI agents and Agentic AI.
-- Learned about RAG and Agentic RAG architectures.
-- Studied Transformer sequence modelling and attention mechanisms.
-- Explored computer vision tasks, including object detection, localization, and image segmentation.
+## Tools Explored
 
-### Day 2 – APIs, MCP and Workflow Automation
+- n8n
+- Google Gemini
+- Ollama
+- Qwen
+- OpenClaw
+- MCP
+- Gmail API
+- Google Drive
+- GitHub
+- Promptfoo
+- Langfuse
+- Hermes Agent
 
-- Learned about APIs and Model Context Protocol.
-- Built Gmail automation workflows using n8n.
-- Explored conversational and session memory.
-- Collaborated on the design of an Intelligent College Helpdesk system.
-
-### Day 3 – Practical Automation and Local AI
-
-- Created an n8n workflow to generate and send AI-powered memes through Gmail.
-- Worked with Google Drive binary data handling.
-- Published my personal portfolio using GitHub Pages.
-- Explored GitHub MCP for repository-related queries.
-- Learned the basics of running local AI models using Ollama and Qwen.
-
-### Day 4 – Multi-Agent Systems and AI Tools
-
-- Developed a multi-agent content generation workflow using n8n and Gemini.
-- Explored research, writing, reviewing, editing, and summarization agents.
-- Demonstrated a custom MCP calculator server.
-- Explored Hermes Agent, Promptfoo, and Langfuse.
-- Had an introductory exploration of OpenClaw and agentic AI workflows.
-
-## 🛠️ Technologies and Tools
-
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website structure |
-| CSS3 | Styling and responsive design |
-| JavaScript | Interactive website functionality |
-| n8n | Workflow automation |
-| Google Gemini | AI-powered tasks |
-| Ollama | Introduction to local LLM execution |
-| Qwen | Local language model exploration |
-| OpenClaw | Introduction to agentic AI |
-| MCP | Connecting AI systems with external tools |
-| Gmail | Email automation |
-| Google Drive | File handling and storage |
-| GitHub | Version control and hosting |
-| GitHub Pages | Website deployment |
-| Promptfoo | AI evaluation exploration |
-| Langfuse | LLM observability exploration |
-| Hermes Agent | AI agent exploration |
-
-## 🚀 Practical Work
-
-Some of the practical implementations explored during the course:
-
-1. Gmail Automation Workflow
-2. Intelligent College Helpdesk Design
-3. Agentic RAG Document Intake Pipeline
-4. AI-Powered Course Assistance Workflow
-5. Multi-Agent Content Generation Pipeline
-6. AI-Generated Meme Delivery Automation
-7. Local LLM Experimentation with Ollama and Qwen
-8. Custom MCP Calculator Server
-
-## 📂 Project Structure
+## Project Structure
 
 ```text
 ai-automation-journal/
-│
 ├── index.html
 ├── style.css
 ├── script.js
 ├── README.md
-│
 └── assets/
-    └── images/
 ```
 
-## 💻 Run Locally
+## Local Setup
 
-You can run this project locally using the following steps.
-
-**1. Clone the repository**
+Clone the repository:
 
 ```bash
 git clone https://github.com/gowtham-ks/ai-automation-journal.git
 ```
 
-**2. Navigate to the project directory**
+Navigate to the project directory:
 
 ```bash
 cd ai-automation-journal
 ```
 
-**3. Open the website**
+Open `index.html` in a web browser to view the website.
 
-Open `index.html` in your browser.
+## Deployment
 
-Alternatively, use the VS Code Live Server extension.
+This project is hosted using GitHub Pages.
 
-## 🌍 Deploy Using GitHub Pages
+To deploy:
 
-1. Create a GitHub repository named `ai-automation-journal`.
-2. Upload `index.html`, `style.css`, `script.js`, and the `assets` folder.
-3. Open repository **Settings**.
-4. Navigate to **Pages**.
-5. Under Build and Deployment, select **Deploy from a branch**.
-6. Select the `main` branch and `/ (root)` folder.
-7. Click **Save**.
-8. Wait for GitHub Pages to publish the website.
+1. Open the repository settings.
+2. Navigate to Pages.
+3. Select Deploy from a branch.
+4. Choose the `main` branch and `/root` directory.
+5. Save the configuration.
 
-Your website will be available
+## Author
+
+**Gowtham KS**
+
+B.Tech Artificial Intelligence and Data Science  
+Velalar College of Engineering and Technology
+
+- GitHub: https://github.com/gowtham-ks
+- Portfolio: https://gowthamks.qzz.io/
+- LinkedIn: https://www.linkedin.com/in/gowtham-ks-816320326/
+
+## License
+
+This project is intended for personal learning and documentation.
